@@ -41,7 +41,7 @@ const focusAreas = [
   {
     title: "Product development",
     description:
-      "R&D milestones, experiment design and data review for science-based startups, from a working bench prototype to a minimum viable product.",
+      "Development plans, experiment design and data review for science-based startups, from lab to product.",
   },
   {
     title: "Scientific due diligence",
@@ -175,7 +175,7 @@ const structuredData = {
   honorificSuffix: "Ph.D.",
   url: "https://gregnewkirk.com",
   image: "https://gregnewkirk.com/images/greg-newkirk-expert.jpg",
-  jobTitle: "Molecular biologist and R&D program lead (contract)",
+  jobTitle: "Molecular biologist and product development consultant",
   alumniOf: "University of California, Riverside",
   knowsAbout: [
     "Molecular biology",
@@ -358,10 +358,8 @@ export default function Home() {
               >
                 Priori Intelligence
               </a>
-              . I lead the R&amp;D program at Manakin Bio, a biosensor startup, on
-              contract. I set the R&amp;D milestones with the CEO and design the
-              experiments for a team of about 10. The team has a working bench
-              prototype, and my job is getting it to a minimum viable product. I
+              . Most recently I wrote the development plan and designed the
+              experiments for Manakin Bio, a biosensor startup. I
               also do scientific and technical due diligence for investors, checking
               a startup&apos;s claims against the patents and the published evidence.
               Priori Intelligence also runs{" "}
